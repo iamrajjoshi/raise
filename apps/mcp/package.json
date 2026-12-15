@@ -13,7 +13,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.0.0",
+    "@modelcontextprotocol/server": "2.5.0",
     "@raise/protocol": "workspace:*",
     "zod": "^4.6.7"
   },
